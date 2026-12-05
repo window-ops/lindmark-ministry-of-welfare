@@ -1,0 +1,7 @@
+# Pages, styles and scripts: browsers must ask the server before using a
+# cached copy. Unchanged files are answered with 304 Not Modified.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|css|js)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

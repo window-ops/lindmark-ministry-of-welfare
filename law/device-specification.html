@@ -1,0 +1,1641 @@
+<!DOCTYPE html>
+<html lang="en-US" class="has-toc">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Device Specification | Ministry of Welfare, Republic of Lindmark</title>
+    <meta name="description" content="Government Decree No. 302 of 2026. Refurbished phones and workstations, coreboot firmware, owner control, AI features off by default, unmodified stable Linux distributions by performance tier and by admission, devices built to order, issuing desks, banking without Google checks, repair, collection and sale for testing.">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" href="../svg/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/print.css">
+    <script>try{var d=document.documentElement,s=localStorage.getItem('lm-store')==='local'?localStorage:sessionStorage,t=s.getItem('lm-theme'),z=s.getItem('lm-text'),p=s.getItem('lm-spacing'),f=s.getItem('lm-focus'),c=s.getItem('lm-toc');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(z&&z!=='0')d.setAttribute('data-text',z);if(p==='wide')d.setAttribute('data-spacing','wide');if(f!=='yellow')d.setAttribute('data-focus','plain');if(s.getItem('lm-wrap')==='off')d.setAttribute('data-wrap','off');var y=s.getItem('lm-currency');if(y==='lk'||y==='eur')d.setAttribute('data-currency',y);if(c==='closed'||(!c&&matchMedia('(max-width: '+64*({'-1':.9,1:1.125,2:1.25,3:1.375,4:1.5}[z]||1)+'rem)').matches))d.setAttribute('data-toc','closed')}catch(e){}</script>
+  </head>
+  <body data-root="../">
+    <a class="skip" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-bar wrap">
+        <a class="brand" href="../"><img src="../svg/emblem.svg" alt="" width="48" height="48"><span class="brand-text"><span class="brand-state">Republic of Lindmark</span><span class="brand-org">Ministry of Welfare</span></span></a>
+        <div class="tools">
+          <button class="tool-btn" id="search-btn" type="button" aria-haspopup="dialog"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="lbl">Search</span><kbd class="lbl">/</kbd></button>
+          <button class="tool-btn" id="a11y-btn" type="button" aria-expanded="false" aria-controls="a11y-panel"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="7.3" r="1.4" fill="currentColor"/><path d="M7 10h10"/><path d="M12 10v4.5"/><path d="m9.5 18.5 2.5-4 2.5 4"/></svg><span class="lbl">Accessibility</span></button>
+          <div class="a11y-panel" id="a11y-panel" role="dialog" aria-modal="false" aria-labelledby="a11y-title" hidden>
+            <div class="a11y-inner">
+              <h2 id="a11y-title">Accessibility settings</h2>
+              <div class="a11y-group" role="group" aria-labelledby="a11y-text-h">
+                <p class="a11y-h" id="a11y-text-h">Text size</p>
+                <div class="a11y-row">
+                  <button class="tool-btn" type="button" data-text-step="-1"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/></svg><span>Smaller</span></button>
+                  <output class="a11y-value" id="a11y-text-value" aria-live="polite">100 percent</output>
+                  <button class="tool-btn" type="button" data-text-step="1"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Larger</span></button>
+                </div>
+              </div>
+              <div class="a11y-group" role="group" aria-labelledby="a11y-theme-h">
+                <p class="a11y-h" id="a11y-theme-h">Color mode</p>
+                <div class="a11y-row">
+                  <button class="tool-btn" type="button" data-theme-set="system" aria-pressed="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="4" width="19" height="13" rx="1.5"/><path d="M8.5 20.5h7"/><path d="M12 17v3.5"/></svg><span>System</span></button>
+                  <button class="tool-btn" type="button" data-theme-set="light" aria-pressed="false"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2"/><path d="M12 19.5v2"/><path d="M2.5 12h2"/><path d="M19.5 12h2"/><path d="m5.3 5.3 1.4 1.4"/><path d="m17.3 17.3 1.4 1.4"/><path d="m5.3 18.7 1.4-1.4"/><path d="m17.3 6.7 1.4-1.4"/></svg><span>Light</span></button>
+                  <button class="tool-btn" type="button" data-theme-set="dark" aria-pressed="false"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><span>Dark</span></button>
+                </div>
+              </div>
+              <div class="a11y-group" role="group" aria-labelledby="a11y-cur-h">
+                <p class="a11y-h" id="a11y-cur-h">Currency</p>
+                <div class="a11y-row">
+                  <button class="tool-btn" type="button" data-currency-set="both" aria-pressed="true"><span>LK and euro</span></button>
+                  <button class="tool-btn" type="button" data-currency-set="lk" aria-pressed="false"><span>LK only</span></button>
+                  <button class="tool-btn" type="button" data-currency-set="eur" aria-pressed="false"><span>Euro only</span></button>
+                </div>
+              </div>
+              <div class="a11y-group" role="group" aria-labelledby="a11y-space-h">
+                <p class="a11y-h" id="a11y-space-h">Reading</p>
+                <label class="switch"><input type="checkbox" id="a11y-spacing" role="switch"><span class="switch-track" aria-hidden="true"></span><span>Wider line and letter spacing</span></label>
+                <label class="switch"><input type="checkbox" id="a11y-focus" role="switch"><span class="switch-track" aria-hidden="true"></span><span>Yellow focus highlight</span></label>
+                <label class="switch"><input type="checkbox" id="a11y-wrap" role="switch" checked><span class="switch-track" aria-hidden="true"></span><span>Balanced line endings</span></label>
+              </div>
+              <div class="a11y-group" role="group" aria-labelledby="a11y-store-h">
+                <p class="a11y-h" id="a11y-store-h">Saving</p>
+                <label class="switch"><input type="checkbox" id="a11y-store" role="switch"><span class="switch-track" aria-hidden="true"></span><span>Remember settings on this device</span></label>
+                <p class="a11y-note" id="a11y-store-note">Settings last until you close the browser tab.</p>
+              </div>
+              <div class="a11y-group">
+                <div class="a11y-row"><button class="tool-btn" type="button" id="a11y-reset"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg><span>Reset all settings</span></button></div>
+              </div>
+            </div>
+          </div>
+          <button class="tool-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6.5h16"/><path d="M4 12h16"/><path d="M4 17.5h16"/></svg><span>Menu</span></button>
+        </div>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <div class="wrap">
+          <ul>
+            <li><a href="../program/">Program</a></li>
+            <li><a href="../needs/">Needs</a></li>
+            <li><a href="../law/" aria-current="true">Law</a></li>
+            <li><a href="../data/">Data</a></li>
+            <li><a href="../world/">World</a></li>
+            <li><a href="../critiques/">Critiques</a></li>
+            <li><a href="../residents/">Residents</a></li>
+            <li><a href="../oversight/">Oversight</a></li>
+            <li><a href="../news/">News</a></li>
+            <li><a href="../about/">About</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <nav class="crumbs wrap" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Home</a></li>
+        <li><a href="../law/">Law</a></li>
+        <li><span aria-current="page">Device Specification</span></li>
+      </ol>
+    </nav>
+    <main id="main" tabindex="-1">
+      <div class="page-head">
+        <div class="wrap">
+          <h1>Device Specification</h1>
+          <p class="lead">Government Decree No. 302 of 2026. Refurbished phones and workstations, coreboot firmware, owner control, AI features off by default, unmodified stable Linux distributions by performance tier and by admission, devices built to order, issuing desks, banking without Google checks, repair, collection and sale for testing.</p>
+          <div class="page-meta">
+            <span><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17"/><path d="M8 3v4"/><path d="M16 3v4"/></svg> Updated December 4, 2026</span>
+            <button class="tool-btn" type="button" data-print><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 9V3.5h10V9"/><rect x="3.5" y="9" width="17" height="8" rx="1.5"/><path d="M7 14h10v6.5H7Z"/></svg><span class="lbl">Print this page</span></button>
+            <button class="tool-btn toc-show" type="button" data-toc-toggle aria-controls="toc" aria-expanded="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6.5h16"/><path d="M4 12h16"/><path d="M4 17.5h16"/></svg><span class="lbl">Contents</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="page-body wrap">
+        <div class="page-grid">
+          <nav class="toc" id="toc" aria-labelledby="toc-h">
+            <div class="toc-head">
+              <h2 id="toc-h" data-notoc>On this page</h2>
+              <button class="toc-hide" type="button" data-toc-toggle aria-controls="toc" aria-label="Hide the list of contents"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg></button>
+            </div>
+            <ol>
+              <li><a href="#v1">Chapter 1: General provisions</a></li>
+              <li><a href="#v2">Chapter 2: Mobile phone</a></li>
+              <li><a href="#v3">Chapter 3: Workstation</a></li>
+              <li><a href="#v4">Chapter 4: Refurbishment</a></li>
+              <li><a href="#v5">Chapter 5: Software, repair and collection</a></li>
+              <li><a href="#v6">Chapter 6: Final provisions</a></li>
+            </ol>
+          </nav>
+          <div class="content">
+            <div class="act-head">
+              <p class="act-no">Government Decree No. 302 of 2026</p>
+              <p><strong>Decree on the Specification of Devices</strong></p>
+              <dl class="kv">
+                <dt>Legal basis</dt>
+                <dd>Basic Needs Act, section 11</dd>
+                <dt>Issued</dt>
+                <dd>October 30, 2026</dd>
+                <dt>In force</dt>
+                <dd>January 1, 2027</dd>
+                <dt>Copyright</dt>
+                <dd>Public domain, dedicated under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. This text may be copied, adapted, translated and enacted without permission or credit.</dd>
+              </dl>
+            </div>
+            <div class="law">
+              <h2 class="chapter" id="v1">Chapter 1: General provisions</h2>
+              <section class="sec" id="s1" aria-labelledby="s1-h">
+                <h3 id="s1-h"><span class="sec-no">Section 1:</span><span>Scope</span><a class="anchor" href="#s1">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>This Decree sets the specification for the mobile phone and the workstation supplied under section 11 of the Basic Needs Act, and for their refurbishment, software, repair and collection.</p>
+                  </div>
+                </div>
+              </section>
+              <section class="sec" id="s2" aria-labelledby="s2-h">
+                <h3 id="s2-h"><span class="sec-no">Section 2:</span><span>Refurbished devices first</span><a class="anchor" href="#s2">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>The Agency shall supply refurbished devices wherever refurbished devices that meet this Decree are available. New devices may be supplied only where refurbished supply cannot meet the specification or the demand.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>The Agency shall report each year the share of refurbished devices supplied.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s3" aria-labelledby="s3-h">
+                <h3 id="s3-h"><span class="sec-no">Section 3:</span><span>Ownership and privacy</span><a class="anchor" href="#s3">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>Devices are the property of the resident. The resident holds the administrator account and may install other software or another operating system.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>The Agency shall not install software that collects data on the use of a device. Device management by the Agency is limited to the remote erasure of a lost device at the owner's request.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s4" aria-labelledby="s4-h">
+                <h3 id="s4-h"><span class="sec-no">Section 4:</span><span>Owner control</span><a class="anchor" href="#s4">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>The owner may unlock, modify and replace the firmware, the bootloader and the operating system of the device, and may change every setting the device offers.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>The Agency shall not:</p>
+                      <ol>
+                        <li>set a firmware, setup or supervisor password on a device, or issue a device with such a password in place;</li>
+                        <li>enroll a device in a remote management service of a manufacturer, a carrier or the Agency, apart from the remote erasure under section 3(2);</li>
+                        <li>lock a phone to a carrier or to a SIM card.</li>
+                      </ol>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>Installing other software, another operating system or other firmware does not end the warranty or the right to repair. The Agency may refuse to cover a fault only where it shows that the owner's change caused the fault.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>At the owner's request, a repair center restores the firmware and the operating system with which the device was issued, at no charge.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(5)</span>
+                    <div>
+                      <p>The owner may install software from any source. Where an operating system allows only software from developers registered with Google or with another company to be installed or started, the owner may turn the restriction off, and the Agency may do so on the owner's behalf under section 16(4).</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s5" aria-labelledby="s5-h">
+                <h3 id="s5-h"><span class="sec-no">Section 5:</span><span>Unmodified distributions</span><a class="anchor" href="#s5">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>An unmodified distribution means an official stable release of a Linux distribution, installed from the official images of that release and updated from the official repositories of that release. Testing, unstable, development and rolling branches are not used. For Debian, this means the current release of its stable branch.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>An official atomic edition of a distribution, which installs and updates the operating system as a single image, such as Fedora Silverblue or Fedora Kinoite, is an unmodified distribution where it meets paragraph (1).</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>The Agency may change settings, add packages from the official repositories and from the sources under section 6, and replace a package with another from the same repositories, as listed in Table 6 and Table 8. It may not install patched, rebuilt or derived versions of the distribution.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>The owner installs updates, and upgrades to a new stable release, with the update tools of the distribution itself. Upgrading to a new stable release is left to the owner.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(5)</span>
+                    <div>
+                      <p>Where the software center of the desktop environment cannot install updates, the Agency adds to the desktop a button labeled Update. The button asks for the owner's password, runs the update commands of the package manager of the distribution, such as apt update followed by apt upgrade on Debian, and shows the progress in a window. Apart from the sources the owner enables under section 6, this button is the only addition to the distribution from outside its official repositories.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(6)</span>
+                    <div>
+                      <p>At least two months before the release in use stops receiving security updates, the Agency sends the owner one notice with the date and the steps for upgrading.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s6" aria-labelledby="s6-h">
+                <h3 id="s6-h"><span class="sec-no">Section 6:</span><span>Software sources</span><a class="anchor" href="#s6">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>Besides the official repositories of the distribution, the owner may choose to enable one or more of the following sources:</p>
+                      <ol>
+                        <li>Flathub, for applications packaged as Flatpak;</li>
+                        <li>RPM Fusion, on Fedora and distributions built on it, for codecs and drivers that the distribution leaves out;</li>
+                        <li>the Snap Store, on distributions that support snaps.</li>
+                      </ol>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>These sources are off unless the owner chooses them, apart from a source that the distribution enables in its own official release, such as Flathub on Pop!_OS. The owner may enable or remove any of them at any time. A distribution with these sources enabled remains an unmodified distribution under section 5.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s7" aria-labelledby="s7-h">
+                <h3 id="s7-h"><span class="sec-no">Section 7:</span><span>Choices before issue</span><a class="anchor" href="#s7">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>The Agency does not add a first-start setup program to a device, and does not modify an operating system to add screens to its setup.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Every choice that this Decree gives the owner about the setup of a device is made at the time and place listed in Table 1: when the resident orders the device, or at the issuing desk before the device is handed over. The staff apply each choice with the settings of the operating system and with packages from its official repositories, or from the sources under section 6.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>At the issuing desk, the resident receives a plain explanation of each option, in person and on paper, and a written record of the choices made. The resident enters every password and PIN without the staff seeing it.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>A choice that the resident does not make is left at the default listed in Table 1.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(5)</span>
+                    <div>
+                      <p>The issuing desk is the desk of the service point or repair center where the resident collects the device. Where the device is delivered at home, the person delivering it acts as the issuing desk. A resident who asks for it receives help at home with these choices, at no charge.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(6)</span>
+                    <div>
+                      <p>The owner may change every choice later in the settings of the device, or at any issuing desk at no charge.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(7)</span>
+                    <div>
+                      <p>A resident who declares, when ordering, that they will set up the workstation themselves makes no choices at the issuing desk. The declaration needs no proof of skill. The resident receives the workstation in one of the following forms, as the resident chooses:</p>
+                      <ol>
+                        <li>with its storage erased, together with installation media on a USB drive, which the resident keeps, holding the official image of any distribution that publishes official images, rolling and atomic releases included, checked against the checksum that the distribution publishes; or</li>
+                        <li>with a distribution offered under section 24 installed with its default settings and none of the additions under sections 5(5), 28 and 29, Table 8 and section 34(2), and with the password of the installation account handed to the resident.</li>
+                      </ol>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(8)</span>
+                    <div>
+                      <p>Under paragraph (7), the choices of firmware supply and legacy booting made when ordering apply in both forms, together with the requirements of sections 19 and 21. The warranty and the right to repair under section 4(3) are unaffected.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Table 1: Choices before issue">
+                <table>
+                  <caption>Table 1: Choices before issue</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Choice</th>
+                      <th scope="col">Device</th>
+                      <th scope="col">When and where</th>
+                      <th scope="col">Default</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Setup by the resident under section 7(7)</th>
+                      <td>Workstation</td>
+                      <td>When ordering: the workstation with installation media, or with the distribution installed as it is</td>
+                      <td>Off: the choices in this table are made at the issuing desk</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Firmware supply under section 21(6)</th>
+                      <td>Workstation</td>
+                      <td>When ordering: accept a device with the manufacturer's firmware, or wait for a device that runs coreboot</td>
+                      <td>The first device available that meets this Decree</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Legacy booting under section 21(1)</th>
+                      <td>Workstation</td>
+                      <td>When ordering</td>
+                      <td>EDK II, starting the computer in UEFI mode</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Quick research station under section 23</th>
+                      <td>Workstation</td>
+                      <td>When ordering: accept a quick research station, or wait for a workstation of Tier 2 or Tier 3</td>
+                      <td>Wait for a workstation of Tier 2 or Tier 3</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Distribution under section 24</th>
+                      <td>Workstation</td>
+                      <td>When ordering: from Table 6, or on request from the systems admitted under section 25</td>
+                      <td>The first distribution listed for the tier in Table 6</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Full-disk encryption under section 28</th>
+                      <td>Workstation</td>
+                      <td>When ordering; the resident replaces the temporary password at the issuing desk</td>
+                      <td>Off</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">User account under section 28</th>
+                      <td>Workstation</td>
+                      <td>At the issuing desk: the resident creates the account and its password, and the staff remove the account used for installation</td>
+                      <td>No default: the account is created before the device is handed over</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Software sources under section 6</th>
+                      <td>Workstation</td>
+                      <td>At the issuing desk</td>
+                      <td>Official repositories only</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Browser extensions under section 29</th>
+                      <td>Workstation, and phones where Firefox is installed</td>
+                      <td>At the issuing desk</td>
+                      <td>No extensions</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Applications from the catalogue under section 33</th>
+                      <td>Workstation</td>
+                      <td>At the issuing desk, and later at any issuing desk</td>
+                      <td>Only the software in Table 8</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">AI features that run on the device under section 34(2)</th>
+                      <td>Workstation</td>
+                      <td>At the issuing desk</td>
+                      <td>Not installed</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Phone system under section 10</th>
+                      <td>Phone</td>
+                      <td>When ordering</td>
+                      <td>Stock Android, set up under section 10(1)(a)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Setup by the resident under section 10(4)</th>
+                      <td>Phone</td>
+                      <td>When ordering: the phone with its bootloader unlocked</td>
+                      <td>Off</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Bootloader of a phone with an Agency build under section 11(4)</th>
+                      <td>Phone</td>
+                      <td>At the issuing desk</td>
+                      <td>Relocked with the keys of the Agency, where the model allows it</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Screen lock under section 14</th>
+                      <td>Phone</td>
+                      <td>At the issuing desk, in the setup of the phone's own operating system</td>
+                      <td>None until the owner sets one</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Google apps and services under section 10</th>
+                      <td>Phone with stock Android</td>
+                      <td>Turned off before issue; the owner may turn them on later in the settings</td>
+                      <td>Off</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">App stores under section 16</th>
+                      <td>Phone</td>
+                      <td>At the issuing desk; where the owner chooses F-Droid, developer verification is turned off under section 16(4)</td>
+                      <td>No store installed</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Firefox</th>
+                      <td>Phone</td>
+                      <td>At the issuing desk, where the owner installs it from the store chosen under section 16</td>
+                      <td>Not installed</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Parental controls under section 15(2)</th>
+                      <td>Phone issued to a child aged 8 to 14</td>
+                      <td>At the issuing desk, by the parent or guardian: the controls of the system, a filtering DNS setting, an open-source parental control app, or none</td>
+                      <td>Off</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">AI features that send data to a service under section 34(1)</th>
+                      <td>Phone and workstation</td>
+                      <td>Turned off before issue; the owner may turn them on later</td>
+                      <td>Off</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <section class="sec" id="s8" aria-labelledby="s8-h">
+                <h3 id="s8-h"><span class="sec-no">Section 8:</span><span>Issuing desks and staff</span><a class="anchor" href="#s8">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>Every issuing desk supports the phone systems under section 10(1)(a) to (c), the distributions in Table 6, the choices in Table 1, the installation of applications under section 33 and full erasure under section 37.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Each region has at least one specialist desk, which also supports every system admitted under section 25 and the setup by the resident under sections 7(7) and 10(4). Where a region has enough specialist staff, every desk in the region offers the specialist service.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>The Agency publishes a training curriculum for desk staff, covering every system the desks support, the choices in Table 1, erasure, accessibility and plain explanation, together with an exam. Staff pass the exam before they work at a desk, and renew it every two years.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>Members of user groups, cooperatives and other organizations who pass the exam under paragraph (3) may be certified to assist at desks. They are paid for their time at the rate for desk staff, and work under the supervision of desk staff.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <h2 class="chapter" id="v2">Chapter 2: Mobile phone</h2>
+              <section class="sec" id="s9" aria-labelledby="s9-h">
+                <h3 id="s9-h"><span class="sec-no">Section 9:</span><span>Phone specification</span><a class="anchor" href="#s9">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>The phone shall meet the requirements in Table 2.</p>
+                  </div>
+                </div>
+              </section>
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Table 2: Mobile phone">
+                <table>
+                  <caption>Table 2: Mobile phone</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Requirement</th>
+                      <th scope="col">Specification</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Source</th>
+                      <td>Refurbished where available; new only where refurbished supply cannot meet the specification or the demand</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Models</th>
+                      <td>Modular phones designed for repair, of the Fairphone kind, first; other models with a LineageOS build under section 11 and a user-replaceable battery where modular supply is limited</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Repairability</th>
+                      <td>Battery, screen, cameras, ports and back cover replaceable by the user with a common screwdriver; spare parts sold for 8 years after the model is issued</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Operating system</th>
+                      <td>Stock Android with no connection to Google by default, LineageOS, a Generic System Image under section 11(2), or another system admitted under section 25</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Software</th>
+                      <td>Bootloader that the owner can unlock and relock with no waiting period, no account and no permission from a carrier; relocking with verified boot keys that the owner enrolls, where the model supports it; security updates under section 12</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Hardware</th>
+                      <td>At least 6 GB of memory and 128 GB of storage; dual SIM or eSIM; a USB-C port; a headphone socket or an adapter</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Materials</th>
+                      <td>Responsibly sourced tin, tantalum, tungsten and gold with published supply-chain audits; at least 30 percent recycled plastics in new devices</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Replacement cycle</th>
+                      <td>5 years, or earlier if repair is not possible</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <section class="sec" id="s10" aria-labelledby="s10-h">
+                <h3 id="s10-h"><span class="sec-no">Section 10:</span><span>Phone operating system</span><a class="anchor" href="#s10">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>The phone runs one of the following, as the resident chooses when ordering:</p>
+                      <ol>
+                        <li>the manufacturer's stock Android, set up so that it makes no connection to Google by default: Google apps and services are turned off before issue, no Google account is required, and the owner may turn them on later;</li>
+                        <li>LineageOS, in an official build for the model or in an Agency build under section 11(1);</li>
+                        <li>a Generic System Image under section 11(2), on a model with neither build;</li>
+                        <li>another system based on Android, such as /e/OS or CalyxOS, in an official build for the model, where it is admitted under section 25; or</li>
+                        <li>a Linux system for phones, such as postmarketOS or Mobian, on a model that the system officially supports, where it is admitted under section 25. Before the resident chooses it, the issuing desk lists the functions of the model that do not yet work on that system.</li>
+                      </ol>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>The Agency shall not add apps to the operating system, apart from the app stores the owner chooses under section 16 and the parental control app under section 15(2)(c).</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>The owner installs updates with the updater of the operating system itself.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>A resident who declares, when ordering, that they will set up the phone themselves receives it with the bootloader unlocked and the stock system of the model installed, and may install any system. The declaration needs no proof of skill. The warranty and the right to repair under section 4(3) are unaffected.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s11" aria-labelledby="s11-h">
+                <h3 id="s11-h"><span class="sec-no">Section 11:</span><span>LineageOS builds and system images</span><a class="anchor" href="#s11">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>Where a model has no official LineageOS build, the Agency may build LineageOS from the upstream source of the LineageOS project, adding only the code the model needs to run: its kernel, its device tree and the vendor files of its manufacturer. The Agency makes no other change, publishes the source and the build instructions, and submits the device code to the LineageOS project.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Where a model has neither an official build nor an Agency build, and supports Project Treble, it may run a Generic System Image that the Agency builds from the source of the Android Open Source Project, with no Google apps or services. The system images that Google publishes for app developers are not issued to residents.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>An official build is used first, an Agency build second and a Generic System Image last. Before the resident chooses an Agency build or a Generic System Image, the issuing desk lists the functions of the model that do not work on it.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>The Agency signs its builds under paragraph (1) with its own keys and publishes the fingerprints of the keys. On models that allow it, the bootloader is relocked with these keys before issue, so that the phone can prove through hardware attestation that it runs an unmodified Agency build. The owner may keep the bootloader unlocked, and may unlock it later under section 4(1).</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s12" aria-labelledby="s12-h">
+                <h3 id="s12-h"><span class="sec-no">Section 12:</span><span>Security updates for phones</span><a class="anchor" href="#s12">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>At issue, a new phone has at least 5 years of security updates left, and a refurbished phone at least 3 years, from its manufacturer, the LineageOS project, the Agency build under section 11(1) or the publisher of the system image under section 11(2).</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>A phone built to the order of the Agency under section 13 receives security updates for at least 8 years from the release of the model.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>When a phone stops receiving security updates, it is replaced at no charge, whatever its replacement cycle under Table 2. The owner may keep the old phone or return it under section 37.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s13" aria-labelledby="s13-h">
+                <h3 id="s13-h"><span class="sec-no">Section 13:</span><span>Phones built to the order of the Agency</span><a class="anchor" href="#s13">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>Where the Agency orders phones to be built, by a cooperative or another manufacturer, the phones meet Table 2 and Table 3. Where the two differ, Table 3 applies.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Before the Agency accepts a model, it tests samples against Table 3, the document scanning test included, and publishes the results together with the method.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>The manufacturer publishes the schematics, the repair manual, and the source of the kernel with the device tree and the drivers, under licenses that allow other systems to be built for the phone. The device code is submitted to the LineageOS project, and the Agency may fund ports of Linux systems for phones to the model.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Table 3: Phones built to the order of the Agency">
+                <table>
+                  <caption>Table 3: Phones built to the order of the Agency</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Requirement</th>
+                      <th scope="col">Specification</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Processor</th>
+                      <td>A 64-bit processor whose maker publishes the kernel source and the drivers, and supports the model for the update period under section 12(2)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Memory and storage</th>
+                      <td>At least 8 GB of memory and 256 GB of storage; a microSD card slot</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Display</th>
+                      <td>A diagonal of 15.5 cm to 17 cm, at least 1,080 pixels wide, and a brightness of at least 600 cd/m² for reading in sunlight; the cover glass replaceable on its own</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Rear camera</th>
+                      <td>Autofocus with a minimum focus distance of 10 cm or less, images of at least 12 megapixels and an LED flash; replaceable as a module</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Document scanning</th>
+                      <td>An A4 page photographed from 30 cm under 300 lux of indoor light gives, with an open-source scanning app from F-Droid, a PDF at 300 dpi in which text set in 8 points is readable</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Front camera</th>
+                      <td>At least 8 megapixels, for video calls and identity checks</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Battery</th>
+                      <td>At least 4,500 mAh, replaceable by the user with a common screwdriver, keeping at least 80 percent of its capacity after 1,000 full charges; a setting that stops charging at 80 percent</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Ports</th>
+                      <td>USB-C with USB Power Delivery; a 3.5 mm headphone socket</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Connectivity</th>
+                      <td>5G and 4G, with calls over both on the networks in Lindmark; Wi-Fi 6 or later; Bluetooth 5 or later; NFC; satellite positioning with GPS and Galileo; one physical SIM and an eSIM</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Security and control</th>
+                      <td>A fingerprint reader; a bootloader that the owner can unlock, and relock with verified boot keys the owner enrolls; hardware attestation available to apps</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Accessibility</th>
+                      <td>Compatibility with hearing aids; a vibration motor strong enough for alerts; a loudspeaker loud enough for calls without holding the phone</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Durability</th>
+                      <td>Protection against dust and water of at least IP54; a published drop test from 1 m onto a hard floor</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Mass</th>
+                      <td>At most 220 g</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Spare parts</th>
+                      <td>Sold at published prices for at least 10 years after the model is issued</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <section class="sec" id="s14" aria-labelledby="s14-h">
+                <h3 id="s14-h"><span class="sec-no">Section 14:</span><span>Phone security</span><a class="anchor" href="#s14">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>Phones encrypt their storage as the operating system does by default. The owner is offered a screen lock with a PIN, a password or a pattern under section 7, with a plain explanation that the lock is what protects the encrypted data. The owner sets the lock without the staff seeing it.</p>
+                  </div>
+                </div>
+              </section>
+              <section class="sec" id="s15" aria-labelledby="s15-h">
+                <h3 id="s15-h"><span class="sec-no">Section 15:</span><span>Phones for children</span><a class="anchor" href="#s15">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>A phone issued to a child aged 8 to 14 runs stock Android by default, set up under section 10(1)(a). The parent or guardian may choose another system offered under section 10.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>The parent or guardian is offered under section 7, with a plain explanation, one or more of:</p>
+                      <ol>
+                        <li>the parental controls that the operating system supports, such as screen time and app limits;</li>
+                        <li>a filtering DNS setting, which blocks websites unsuitable for children through a resolver that the Agency names publicly together with its blocking policy;</li>
+                        <li>an open-source parental control app from F-Droid, installed at the issuing desk.</li>
+                      </ol>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>No other control software is installed. Every control is off by default, and the parent or guardian may decline all of them.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s16" aria-labelledby="s16-h">
+                <h3 id="s16-h"><span class="sec-no">Section 16:</span><span>App store choice</span><a class="anchor" href="#s16">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>Before a phone that runs a system based on Android is issued, the owner is offered under section 7, with a plain explanation of each option, one or more of:</p>
+                      <ol>
+                        <li>F-Droid, a store of free and open-source apps;</li>
+                        <li>Aurora Store, which installs apps from Google Play without a Google account;</li>
+                        <li>on stock Android, turning on Google Play and Google services, which connects the phone to Google.</li>
+                      </ol>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>The staff install the stores the owner chooses from their official sources. The owner may add or remove a store at any time.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>On a Linux system for phones, the app stores are those of the system itself, with the sources under section 6.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>Where the owner chooses F-Droid, and the operating system checks before installing or starting an app that its developer is registered with Google or with another company, the Agency may turn off or bypass that check on the phone, by any method the system allows, so that F-Droid and the apps it distributes can be installed and run.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(5)</span>
+                    <div>
+                      <p>The Agency builds and the system images under section 11 are issued with no such check.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(6)</span>
+                    <div>
+                      <p>Where the check can be turned off only through a procedure that the system provides for experienced users, the staff carry out the procedure with the owner at the issuing desk, and the owner confirms each step. Where the procedure includes a waiting period, the phone is handed over after it ends.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(7)</span>
+                    <div>
+                      <p>The owner may turn the check back on at any time where the system allows it. Before the owner chooses, the issuing desk explains in plain terms what the check does and what turning it off means for the security of the phone.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s17" aria-labelledby="s17-h">
+                <h3 id="s17-h"><span class="sec-no">Section 17:</span><span>Data plan</span><a class="anchor" href="#s17">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>The data plan includes 30 GB of mobile data a month, unlimited calls and messages within Lindmark, and roaming in the Free Trade Area at domestic prices.</p>
+                  </div>
+                </div>
+              </section>
+              <section class="sec" id="s18" aria-labelledby="s18-h">
+                <h3 id="s18-h"><span class="sec-no">Section 18:</span><span>Banking and public services</span><a class="anchor" href="#s18">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>The Agency includes in the supply contracts for the basic payment account under section 34 of the Decree on Entitlement Standards a requirement that the online banking of the account works on every phone system offered under section 10, and on a phone with an unlocked bootloader, without requiring an integrity check by Google or by the manufacturer of the phone. The apps and websites of the civic portal and the entitlement card meet the same requirement.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Where a bank under the supply contracts, the civic portal or the entitlement card checks the integrity of a phone, the check uses the hardware attestation of Android, and accepts the signing keys of the Agency builds under section 11(4) and of the systems admitted under section 25 that publish their keys. The result of the check may limit what the app does on the phone, and never closes access to the account under paragraphs (1) and (3).</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>The basic payment account can be used in full without a phone: through online banking in any web browser, with strong login through a hardware token or a card reader that the bank supplies at no charge; through payment with the bank card; and in person at the counters of the Postal Bank and of the cooperative banks.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>The supply contract with the Postal Bank requires it to publish an open-source app for the basic payment account in F-Droid, which checks the phone only under paragraph (2).</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(5)</span>
+                    <div>
+                      <p>Before the resident chooses a phone system other than stock Android with Google services turned on, or a phone with an unlocked bootloader, the issuing desk explains in plain terms that the apps of other banks and of some other services may refuse to run on it, and explains the ways of banking under paragraph (3).</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(6)</span>
+                    <div>
+                      <p>The Agency publishes, and keeps up to date, a list of the banking and payment apps known to run on each phone system offered.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(7)</span>
+                    <div>
+                      <p>The Agency reports each year to the Ministry of Welfare on the banks and payment services that refuse phones issued under this Decree, so that the Government may propose to the Riksting rules on device checks that apply to every payment service in Lindmark.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <h2 class="chapter" id="v3">Chapter 3: Workstation</h2>
+              <section class="sec" id="s19" aria-labelledby="s19-h">
+                <h3 id="s19-h"><span class="sec-no">Section 19:</span><span>Workstation specification</span><a class="anchor" href="#s19">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>The workstation shall meet the requirements in Table 4. The resident may choose a laptop or a desktop computer.</p>
+                  </div>
+                </div>
+              </section>
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Table 4: Workstation">
+                <table>
+                  <caption>Table 4: Workstation</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Requirement</th>
+                      <th scope="col">Specification</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Source</th>
+                      <td>Refurbished where available; new only where refurbished supply cannot meet the specification or the demand</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Firmware</th>
+                      <td>coreboot with a TianoCore EDK II or SeaBIOS payload, built from published source code, with the binary components listed under section 21(3); the manufacturer's firmware only under section 21(6)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Management engine</th>
+                      <td>Disabled or reduced where the platform allows; remote management, such as Intel AMT, turned off on every device</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Secure Boot</th>
+                      <td>Off by default; where on, the Microsoft UEFI CA key is enrolled so that distributions that start through shim can boot; the owner may remove it, replace the keys or enroll their own</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Operating system</th>
+                      <td>An unmodified stable release of a Linux distribution, chosen by the resident from Table 6 for the performance tier, or from the systems admitted under section 25</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Hardware</th>
+                      <td>At least a 64-bit processor, 2 GB of memory and 128 GB of solid-state storage; a laptop screen diagonal of at least 33 cm; memory and storage replaceable wherever the model allows</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Accessibility</th>
+                      <td>Screen reader, magnifier, high-contrast theme and alternative input methods installed and working</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Replacement cycle</th>
+                      <td>6 years, or earlier if repair is not possible</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <section class="sec" id="s20" aria-labelledby="s20-h">
+                <h3 id="s20-h"><span class="sec-no">Section 20:</span><span>Workstations built to the order of the Agency</span><a class="anchor" href="#s20">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>Where the Agency orders laptops or desktop computers to be built, by a cooperative or another manufacturer, they meet Table 4 and Table 5. Where the two differ, Table 5 applies.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Before the Agency accepts a model, it tests samples against Table 5, the camera test and the test with each distribution in Table 6 included, and publishes the results together with the method.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>The manufacturer publishes the schematics, the repair manual, and the source of the firmware, the firmware of the embedded controller included. The coreboot port of the model is submitted to the coreboot project under section 21(8).</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Table 5: Workstations built to the order of the Agency">
+                <table>
+                  <caption>Table 5: Workstations built to the order of the Agency</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Requirement</th>
+                      <th scope="col">Specification</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Firmware</th>
+                      <td>coreboot from the first unit, with open silicon initialization code, such as AMD openSIL, wherever the processor supports it</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Processor and graphics</th>
+                      <td>A 64-bit processor and a graphics processor supported by the mainline Linux kernel and by open-source drivers in Mesa when the model is issued</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Memory and storage</th>
+                      <td>At least 16 GB of memory in at least one replaceable module; at least 512 GB of storage on a replaceable M.2 NVMe drive</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Linux support</th>
+                      <td>Every component works with the distributions in Table 6 on Wayland when the model is issued, with firmware from their official repositories only</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Laptop display</th>
+                      <td>A diagonal of 35 cm to 40 cm, at least 1,920 by 1,080 pixels, a matte surface and a brightness of at least 300 cd/m²; replaceable on its own</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Laptop keyboard</th>
+                      <td>Replaceable on its own, available in the Lindmark layout and other national layouts, backlit and resistant to small spills</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Camera</th>
+                      <td>At least 1,080 pixels high, with a sliding privacy cover; text set in 12 points on a page held 30 cm from the camera is readable in a video call</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Laptop battery</th>
+                      <td>At least 50 Wh, replaceable by the user with a common screwdriver, keeping at least 80 percent of its capacity after 1,000 full charges; a setting that stops charging at 80 percent</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Ports</th>
+                      <td>Charging through USB-C with USB Power Delivery from any standard charger; at least two USB-C and one USB-A ports; HDMI or DisplayPort; a 3.5 mm audio socket; wired Ethernet on desktop computers</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Connectivity</th>
+                      <td>Wi-Fi 6 or later and Bluetooth 5 or later, on a replaceable card supported by the mainline Linux kernel</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Desktop computer</th>
+                      <td>A standard power supply, standard storage and memory modules and replaceable fans, in a case that opens without tools</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Durability</th>
+                      <td>A published test of the hinge, the keyboard and a drop from 75 cm for laptops</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Mass</th>
+                      <td>At most 1.6 kg for a laptop</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Spare parts</th>
+                      <td>Sold at published prices for at least 10 years after the model is issued</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <section class="sec" id="s21" aria-labelledby="s21-h">
+                <h3 id="s21-h"><span class="sec-no">Section 21:</span><span>Firmware</span><a class="anchor" href="#s21">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>The workstation runs coreboot. The payload is TianoCore EDK II, which starts the computer in UEFI mode, or SeaBIOS where the resident asks for legacy booting.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>For each model, the Agency publishes the source code, the configuration and the build instructions of the firmware it installs, so that any person can build the image and compare it with the image on the device.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>Where a processor cannot start without binary code from its manufacturer, such as Intel FSP, AMD silicon initialization code or processor microcode, the firmware may include that code. The Agency publishes for each model the list of binary components with their versions, and replaces each of them with open code once an open replacement, such as AMD openSIL, supports the platform.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>Where the platform allows the management engine, such as Intel ME or AMD PSP, to be disabled or reduced to the functions needed to start the computer, the device is issued with it disabled or reduced. Remote management functions, such as Intel AMT, are turned off on every device.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(5)</span>
+                    <div>
+                      <p>Write protection of the firmware chip, where the device has it, is under the owner's control. For each model, the Agency publishes instructions for reading, backing up and replacing the firmware.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(6)</span>
+                    <div>
+                      <p>Where refurbished and new devices that run coreboot cannot meet the demand, the Agency may supply devices with the manufacturer's firmware, on the following conditions:</p>
+                      <ol>
+                        <li>the firmware settings are open to the owner under section 4(2);</li>
+                        <li>Secure Boot meets Table 4;</li>
+                        <li>firmware updates are available through the Linux Vendor Firmware Service or another method that works on the distribution;</li>
+                        <li>the management engine meets paragraph (4);</li>
+                        <li>before ordering, the resident is told which firmware the device runs and may choose to wait for a device that runs coreboot.</li>
+                      </ol>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(7)</span>
+                    <div>
+                      <p>The Agency publishes each year the share of workstations supplied under paragraph (6), and sets a target for reducing it.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(8)</span>
+                    <div>
+                      <p>The Agency may fund the porting of coreboot to models it supplies in large numbers, on condition that the work is published under a free license and submitted to the coreboot project.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s22" aria-labelledby="s22-h">
+                <h3 id="s22-h"><span class="sec-no">Section 22:</span><span>Performance tiers</span><a class="anchor" href="#s22">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>The Agency shall assign each workstation to a performance tier by its memory and processor. Table 6 lists the distributions offered by default on each tier.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Desktop environments set out like Windows, such as Xfce, are used on low-performance computers. On higher-performance computers KDE Plasma is used with its default Breeze theme, GNOME with its default settings, and COSMIC on Pop!_OS.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s23" aria-labelledby="s23-h">
+                <h3 id="s23-h"><span class="sec-no">Section 23:</span><span>Memory upgrades and quick research stations</span><a class="anchor" href="#s23">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>During refurbishment, the memory of a computer is raised to at least 4 GB wherever its slots allow.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>A computer that keeps less than 4 GB of memory, or has a processor with two cores or fewer, is issued as a quick research station, suited to reading, searching the web, writing documents and schoolwork. It runs a distribution of Tier 1.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>Before ordering, the resident is told what a quick research station can and cannot do, and may accept one or wait for a workstation of Tier 2 or Tier 3. A resident who accepts one may exchange it at no charge when a workstation of Tier 2 or Tier 3 becomes available.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s24" aria-labelledby="s24-h">
+                <h3 id="s24-h"><span class="sec-no">Section 24:</span><span>Choice of distribution</span><a class="anchor" href="#s24">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>The resident chooses the distribution when ordering the workstation, from those listed in Table 6 for its tier, or on request from the systems admitted under section 25 that run acceptably on it, with screenshots and a plain explanation of each. The Agency installs the chosen distribution.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Where only one distribution runs acceptably on a computer, such as antiX on some older computers, that distribution is installed and the resident is told why.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>The resident may ask the Agency to reinstall the workstation with another distribution offered for its tier, once a year at no charge.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Table 6: Performance tiers">
+                <table>
+                  <caption>Table 6: Performance tiers</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Tier</th>
+                      <th scope="col">Hardware</th>
+                      <th scope="col">Distribution</th>
+                      <th scope="col">Desktop</th>
+                      <th scope="col">Display server</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Tier 1: quick research stations under section 23</th>
+                      <td>Less than 4 GB of memory after the upgrade under section 23(1), or a processor with two cores or fewer</td>
+                      <td>Debian with Xfce; antiX, with Thunar as the file manager, only where Debian with Xfce does not run acceptably</td>
+                      <td>Set out with a taskbar and a start menu at the bottom of the screen</td>
+                      <td>X11, which antiX requires and older graphics hardware often needs</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Tier 2: standard computers</th>
+                      <td>4 GB to 8 GB of memory</td>
+                      <td>Debian with Xfce</td>
+                      <td>Xfce set out like Windows: a taskbar at the bottom, a start menu at the left, window buttons at the top right</td>
+                      <td>Wayland where the Xfce release in Debian supports it for the hardware, otherwise X11</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Tier 3: higher-performance computers</th>
+                      <td>8 GB of memory or more and a graphics processor that supports Wayland</td>
+                      <td>Debian with KDE Plasma, Debian with GNOME, Pop!_OS, Debian with Xfce</td>
+                      <td>KDE Plasma with its default Breeze theme, GNOME with its default settings, COSMIC, the default desktop of Pop!_OS, or Xfce set out like Windows</td>
+                      <td>Wayland</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <section class="sec" id="s25" aria-labelledby="s25-h">
+                <h3 id="s25-h"><span class="sec-no">Section 25:</span><span>Admission of operating systems</span><a class="anchor" href="#s25">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>A distribution for the workstation, or a system for the phone under section 10(1)(d) and (e), is admitted where it meets all of the following:</p>
+                      <ol>
+                        <li>it is an official stable release, or an official atomic edition, under section 5(1) and (2), or, for a phone system, an official release for the model;</li>
+                        <li>it consists of free software by default, with non-free components only under section 26;</li>
+                        <li>its installer offers full-disk encryption, or, on a phone, it encrypts the storage by default;</li>
+                        <li>it sends no usage data by default;</li>
+                        <li>the accessibility tools in Table 4 work on it, and it supports the Lindmark language and the Lindmark keyboard layout;</li>
+                        <li>the card reader software for the digital identity and the apps of the civic portal are available for it from its official repositories or from a source under section 6;</li>
+                        <li>it starts on a workstation that runs coreboot, with Secure Boot on and off, or, for a phone system, it runs on at least one model the Agency supplies;</li>
+                        <li>it publishes the date on which each release stops receiving security updates.</li>
+                      </ol>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Any resident, group of residents or organization may propose a system for admission. The Agency tests the system against paragraph (1) within 90 days, and publishes its decision with the reasons. The proposer may appeal the decision as any other decision of the Agency.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>The Agency publishes the list of admitted systems, with the tiers and the phone models on which each runs acceptably. Where a system no longer meets paragraph (1), the Agency removes it from the list and informs the owners who use it. Those owners may keep it.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s26" aria-labelledby="s26-h">
+                <h3 id="s26-h"><span class="sec-no">Section 26:</span><span>Device firmware and drivers</span><a class="anchor" href="#s26">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>Non-free firmware and drivers from the official repositories of the distribution, such as Debian's non-free-firmware section, or from a source under section 6 that the owner has enabled, may be installed where the hardware needs them to work properly. This section covers firmware that the operating system loads into components such as wireless cards and graphics processors. The firmware that starts the workstation is governed by section 21.</p>
+                  </div>
+                </div>
+              </section>
+              <section class="sec" id="s27" aria-labelledby="s27-h">
+                <h3 id="s27-h"><span class="sec-no">Section 27:</span><span>Display server</span><a class="anchor" href="#s27">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>The Wayland display server is used wherever the distribution and the hardware support it. X11 is used only where the distribution, the desktop, the hardware or software the resident needs requires it. GNOME removed its X11 session in version 50, and KDE Plasma in version 6.8, so releases of a distribution that carry these versions run on Wayland only, with XWayland for applications that need X11.</p>
+                  </div>
+                </div>
+              </section>
+              <section class="sec" id="s28" aria-labelledby="s28-h">
+                <h3 id="s28-h"><span class="sec-no">Section 28:</span><span>Accounts and encryption</span><a class="anchor" href="#s28">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>The resident creates the user account under section 7, and sets its password without the staff seeing it.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Full-disk encryption is offered when the resident orders the workstation, with a plain explanation: it protects data if the computer is lost, and data cannot be recovered without the password or the recovery key. Encryption is set up when the distribution is installed, so the choice is made before installation.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>Where the resident chooses encryption, the Agency installs the distribution with a temporary encryption password. At the issuing desk, the resident sets a new password, the temporary password is removed, and the staff check that the new password opens the computer. A recovery key is created at the desk and printed for the resident.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s29" aria-labelledby="s29-h">
+                <h3 id="s29-h"><span class="sec-no">Section 29:</span><span>Browser setup</span><a class="anchor" href="#s29">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>The resident is offered, under section 7, to personalize the browser. If the resident chooses to personalize it:</p>
+                      <ol>
+                        <li>uBlock Origin, an ad and tracker blocker, is installed;</li>
+                        <li>the resident may also choose further privacy extensions, such as LocalCDN and CanvasBlocker.</li>
+                      </ol>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Extensions are installed from the official repositories of the distribution where they are packaged there, and otherwise from the add-on site of Firefox.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>Every extension can be removed at any time. The same offer is made for Firefox on phones where the owner installs Firefox before issue.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <h2 class="chapter" id="v4">Chapter 4: Refurbishment</h2>
+              <section class="sec" id="s30" aria-labelledby="s30-h">
+                <h3 id="s30-h"><span class="sec-no">Section 30:</span><span>Refurbishment standard</span><a class="anchor" href="#s30">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>A refurbished device shall meet the requirements in Table 7 before it is issued.</p>
+                  </div>
+                </div>
+              </section>
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Table 7: Refurbishment">
+                <table>
+                  <caption>Table 7: Refurbishment</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Requirement</th>
+                      <th scope="col">Standard</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Storage</th>
+                      <td>Erased by a method that overwrites or cryptographically erases all data, with the result verified and recorded</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Firmware</th>
+                      <td>coreboot installed where the model is supported, with the image and its checksum recorded; setup and supervisor passwords removed; the management engine set under section 21(4)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Memory</th>
+                      <td>Raised to at least 4 GB wherever the slots allow, under section 23(1)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Battery</th>
+                      <td>Replaced if its capacity is below 80 percent of the original</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Testing</th>
+                      <td>Screen, keyboard, ports, cameras, speakers, microphone, network and charging tested and recorded</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Cosmetic condition</th>
+                      <td>No cracks on the screen; marks on the case are allowed</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Warranty</th>
+                      <td>2 years from the date of issue, the same as for a new device</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <h2 class="chapter" id="v5">Chapter 5: Software, repair and collection</h2>
+              <section class="sec" id="s31" aria-labelledby="s31-h">
+                <h3 id="s31-h"><span class="sec-no">Section 31:</span><span>Installed software</span><a class="anchor" href="#s31">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>The workstation is issued with the software in Table 8, from the official repositories of the distribution.</p>
+                  </div>
+                </div>
+              </section>
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Table 8: Installed software">
+                <table>
+                  <caption>Table 8: Installed software</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Use</th>
+                      <th scope="col">Software</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Office suite</th>
+                      <td>LibreOffice, with the interface package that matches the desktop</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Software center</th>
+                      <td>GNOME Software, Discover or the center of the distribution, under section 32</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Web browser</th>
+                      <td>Firefox, in the Extended Support Release where the distribution provides it; uBlock Origin and other privacy extensions when the resident chooses to personalize the browser</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">E-mail and calendar</th>
+                      <td>Thunderbird</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Documents and media</th>
+                      <td>A PDF reader, an image viewer and a media player from the distribution, matching the toolkit of the desktop under section 32(2)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Civic services</th>
+                      <td>A link to the civic portal and the card reader software for the digital identity</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Not installed</th>
+                      <td>Advertising, trial software, software that sends usage data, or assistants that send text, voice, images or files to an AI service</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <section class="sec" id="s32" aria-labelledby="s32-h">
+                <h3 id="s32-h"><span class="sec-no">Section 32:</span><span>Software center and toolkit</span><a class="anchor" href="#s32">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>Every workstation has a graphical software center from the official repositories of the distribution: GNOME Software on desktops built with GTK, such as GNOME, Xfce and the desktop of antiX; Discover on KDE Plasma; and the center of the distribution where it has its own, such as the COSMIC Store on Pop!_OS.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Where the distribution packages an application in versions built for different desktops, the version that matches the desktop is installed: GTK applications on desktops built with GTK, Qt applications on KDE Plasma, and COSMIC applications on COSMIC.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s33" aria-labelledby="s33-h">
+                <h3 id="s33-h"><span class="sec-no">Section 33:</span><span>Help with installing applications</span><a class="anchor" href="#s33">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>At the issuing desk, the resident may tick applications from a printed catalogue, and the staff install them from the official repositories or from the sources the resident enabled under section 6. The same service is available later at any issuing desk, at no charge.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>The catalogue states for each application what it does, which toolkit it uses and which source it comes from. The Agency publishes the catalogue and keeps it up to date.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>The Agency runs a telephone help line where staff guide the owner through installing an application or changing a setting. The staff do not connect to the device remotely.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s34" aria-labelledby="s34-h">
+                <h3 id="s34-h"><span class="sec-no">Section 34:</span><span>Artificial intelligence</span><a class="anchor" href="#s34">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>A device is issued with no assistant, chatbot or other feature that sends text, voice, images, files or screen contents to an AI service. Where the operating system includes such a feature, it is turned off before issue, and the owner may turn it on later.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Features that run an AI model entirely on the device, such as speech recognition, text recognition in scanned documents or reading text aloud, may be installed on the workstation from the official repositories where they serve the accessibility requirement in Table 4. They are explained under section 7, and the owner may turn them off or remove them.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>The owner may install and run any AI model or AI software, including models that run on the device itself. The Agency does not restrict or monitor this use.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>Data from a device, and the records the Agency keeps about it, are not used to train AI models without the express consent of the owner, which the owner may withdraw at any time.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(5)</span>
+                    <div>
+                      <p>A decision on the supply, repair or replacement of a device under this Decree is not taken by an automated system alone. A person reviews each decision, and the resident may ask for its reasons in writing.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s35" aria-labelledby="s35-h">
+                <h3 id="s35-h"><span class="sec-no">Section 35:</span><span>Repair service</span><a class="anchor" href="#s35">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>The Agency shall contract repair centers so that a resident can have a device repaired within 5 working days, with a loan device during the repair.</p>
+                  </div>
+                </div>
+              </section>
+              <section class="sec" id="s36" aria-labelledby="s36-h">
+                <h3 id="s36-h"><span class="sec-no">Section 36:</span><span>Accessories</span><a class="anchor" href="#s36">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>Each device is issued with a charger on request. Keyboards with the Lindmark layout and other national layouts are available on request.</p>
+                  </div>
+                </div>
+              </section>
+              <section class="sec" id="s37" aria-labelledby="s37-h">
+                <h3 id="s37-h"><span class="sec-no">Section 37:</span><span>Collection and recycling</span><a class="anchor" href="#s37">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>Old devices are collected at no charge, and are refurbished for reissue or recycled.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>A device is accepted for return only after its storage has been fully erased. Full erasure means that every block of the storage is overwritten, that the storage is erased with its own sanitize or secure erase command, or, where the whole storage is encrypted, that the encryption key is destroyed. A quick format or the deletion of files is not full erasure.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>The owner may erase the device before returning it, or have it erased at an issuing desk in the owner's presence, at no charge. The owner receives a written record of the method used and the result.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>Before a returned device is reissued, it is erased again under Table 7.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="sec" id="s38" aria-labelledby="s38-h">
+                <h3 id="s38-h"><span class="sec-no">Section 38:</span><span>Devices sold for testing</span><a class="anchor" href="#s38">Link</a></h3>
+                <ol class="paras">
+                  <li>
+                    <span class="pn">(1)</span>
+                    <div>
+                      <p>The Agency sells phones and workstations of every model built under sections 13 and 20 to any person or organization outside the program, at the cost of building and delivering them, with no margin.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(2)</span>
+                    <div>
+                      <p>Where it does not reduce the supply to residents, the Agency also sells, on the same basis, units of the other models it supplies, refurbished or new.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(3)</span>
+                    <div>
+                      <p>Devices sold under this section carry the same firmware and system as the devices issued to residents, the Agency builds and their signing keys under section 11(4) included, so that developers, banks and public services can test their software against them. On request, a unit is sold with the bootloader unlocked.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="pn">(4)</span>
+                    <div>
+                      <p>Supply to residents comes first. The Agency publishes the prices and the calculation of the cost.</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <h2 class="chapter" id="v6">Chapter 6: Final provisions</h2>
+              <section class="sec" id="s39" aria-labelledby="s39-h">
+                <h3 id="s39-h"><span class="sec-no">Section 39:</span><span>Review</span><a class="anchor" href="#s39">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>Every two years, the Agency shall review and publish the distributions offered by default in Table 6 and the tier limits, the list of systems admitted under section 25, the models that run coreboot with the binary components listed under section 21(3), and the share of workstations supplied under section 21(6).</p>
+                  </div>
+                </div>
+              </section>
+              <section class="sec" id="s40" aria-labelledby="s40-h">
+                <h3 id="s40-h"><span class="sec-no">Section 40:</span><span>Entry into force</span><a class="anchor" href="#s40">Link</a></h3>
+                <div class="single">
+                  <div>
+                    <p>This Decree enters into force on January 1, 2027.</p>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-brand"><img src="../svg/emblem.svg" alt="" width="40" height="40"><strong>Ministry of Welfare<br>Republic of Lindmark</strong></p>
+            <address>Velferdshuset, Kongsgata 14<br>0151 Sundby<br>Phone +00 22 40 10 00</address>
+          </div>
+          <div>
+            <h2>The program</h2>
+            <ul>
+              <li><a href="../program/">About the program</a></li>
+              <li><a href="../needs/">Covered needs</a></li>
+              <li><a href="../program/timeline.html">Phase-in schedule</a></li>
+              <li><a href="../data/calculator.html">Calculator</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Law and evidence</h2>
+            <ul>
+              <li><a href="../law/basic-needs-act.html">Basic Needs Act</a></li>
+              <li><a href="../data/">Data and costing</a></li>
+              <li><a href="../world/">Experience in other countries</a></li>
+              <li><a href="../critiques/">Critiques and responses</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Help</h2>
+            <ul>
+              <li><a href="../residents/how-to-claim.html">How to claim</a></li>
+              <li><a href="../residents/appeals.html">Appeals and complaints</a></li>
+              <li><a href="../residents/faq.html">Questions and answers</a></li>
+              <li><a href="../about/search.html">Search the site</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-more">
+          <div>
+            <p>Ministry of Welfare</p>
+            <ul>
+              <li><span class="plink">Pensions</span></li>
+              <li><span class="plink">Families and children</span></li>
+              <li><span class="plink">Disability</span></li>
+              <li><span class="plink">Social services</span></li>
+              <li><span class="plink">Press room</span></li>
+              <li><span class="plink">Jobs at the Ministry</span></li>
+            </ul>
+          </div>
+          <div>
+            <p>Government of Lindmark</p>
+            <ul>
+              <li><span class="plink">Government offices</span></li>
+              <li><span class="plink">Basic Needs Agency</span></li>
+              <li><span class="plink">Civic portal</span></li>
+              <li><span class="plink">Statistics Lindmark</span></li>
+              <li><span class="plink">Riksting</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-legal">
+          <p>This is a fictional government website: the Republic of Lindmark, its laws and its figures are invented. The cases on the World pages are real and cite their sources. By miculpionier (<a href="https://miculpionier.ro">miculpionier.ro</a>). The law texts are in the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Other text, data and images are licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; code is licensed under the <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL 3.0 or later</a>. Noto Sans is licensed under the SIL Open Font License 1.1. Chart.js is licensed under the MIT License.</p>
+          <p><a href="../about/">About this site</a> &middot; <a href="../about/sources.html">Sources</a></p>
+        </div>
+      </div>
+    </footer>
+    <button class="to-top" id="to-top" type="button" aria-label="Back to top"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19.5v-15"/><path d="m6 10.5 6-6 6 6"/></svg></button>
+    <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-label">
+      <form class="search-form" method="dialog" role="search">
+        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <label class="visually-hidden" for="search-input" id="search-label">Search the site</label>
+        <input class="search-input" id="search-input" type="search" autocomplete="off" placeholder="Search the site">
+        <button class="tool-btn" id="search-close" type="button" aria-label="Close search"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg></button>
+      </form>
+      <ul class="search-results" id="search-results"></ul>
+      <div class="search-bar">
+        <p id="search-status" role="status">Type at least one word.</p>
+        <p class="search-keys"><kbd>&uarr;</kbd> <kbd>&darr;</kbd> to move, <kbd>Enter</kbd> to open, <kbd>Esc</kbd> to close</p>
+      </div>
+    </dialog>
+    <script src="../js/search-index.js"></script>
+    <script src="../js/site.js"></script>
+    <script src="../js/pretty-wrap.js"></script>
+  </body>
+</html>

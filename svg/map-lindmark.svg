@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-labelledby="map-title map-desc" font-family="Noto Sans, Arial, sans-serif">
+  <title id="map-title">Map of the Republic of Lindmark</title>
+  <desc id="map-desc">Seven regions with resident population and the year shelter entitlements begin in each region.</desc>
+  <rect width="400" height="600" fill="#eef4f8"/>
+  <g id="regions" stroke="#1b6b3a" stroke-width="1.4" stroke-linejoin="round">
+    <polygon id="r-nordvik" points="312.0,138.0 300.0,94.0 268.0,78.0 248.0,40.0 210.0,22.0 180.0,60.0 150.0,100.0 140.0,140.0 129.9,160.1 302.2,153.7" fill="#cfe6d6">
+      <title>Nordvik: 620,000 residents, shelter wave 1</title>
+    </polygon>
+    <polygon id="r-fjordland" points="120.0,180.0 96.0,220.0 70.0,260.0 90.0,300.0 205.0,300.0 200.0,154.0 131.1,157.8" fill="#f3f7f4">
+      <title>Fjordland: 940,000 residents, shelter wave 3</title>
+    </polygon>
+    <polygon id="r-ostmark" points="338.0,258.0 322.0,208.0 292.0,170.0 303.3,151.9 200.0,154.0 205.0,300.0 312.0,300.0" fill="#f3f7f4">
+      <title>Ostmark: 1,180,000 residents, shelter wave 3</title>
+    </polygon>
+    <polygon id="r-mellanland" points="348.0,392.0 332.0,340.0 312.0,300.0 90.0,300.0 80.0,350.0 90.6,398.2 347.6,393.0" fill="#e4f0e7">
+      <title>Mellanland: 1,710,000 residents, shelter wave 2</title>
+    </polygon>
+    <polygon id="r-vestkyst" points="98.0,432.0 104.0,476.0 111.5,482.0 216.0,482.0 218.0,396.0 90.6,398.3" fill="#e4f0e7">
+      <title>Vestkyst: 1,360,000 residents, shelter wave 2</title>
+    </polygon>
+    <polygon id="r-sundby" points="318.0,476.0 330.0,436.0 347.5,393.2 218.0,396.0 216.0,482.0 311.0,482.0" fill="#cfe6d6">
+      <title>Sundby Capital Region: 3,050,000 residents, shelter wave 1</title>
+    </polygon>
+    <polygon id="r-sydhavn" points="134.0,500.0 160.0,524.0 178.0,560.0 212.0,578.0 250.0,572.0 276.0,540.0 290.0,500.0 311.0,482.0 111.5,482.0" fill="#e4f0e7">
+      <title>Sydhavn: 1,140,000 residents, shelter wave 2</title>
+    </polygon>
+  </g>
+  <g id="cities" fill="#17251c">
+    <circle class="marker" cx="244" cy="141" r="3.4"/>
+    <text class="city" data-region="nordvik" x="252" y="145" font-size="10.5">Halvik</text>
+    <circle class="marker" cx="112" cy="262" r="3.4"/>
+    <text class="city" data-region="fjordland" x="120" y="266" font-size="10.5">Skarvik</text>
+    <circle class="marker" cx="248" cy="262" r="3.4"/>
+    <text class="city" data-region="ostmark" x="256" y="266" font-size="10.5">Lindholm</text>
+    <circle class="marker" cx="124" cy="372" r="3.4"/>
+    <text class="city" data-region="mellanland" x="132" y="376" font-size="10.5">Marby</text>
+    <circle class="marker" cx="238" cy="410" r="3.4"/>
+    <text class="city" data-region="sundby" x="246" y="414" font-size="10.5">Brennby</text>
+    <rect class="marker" x="295" y="459" width="10" height="10" transform="rotate(45 300 464)"/>
+    <text class="city" data-region="sundby" x="290" y="468" text-anchor="end" font-size="11.5" font-weight="700">Sundby</text>
+    <circle class="marker" cx="196" cy="548" r="3.4"/>
+    <text class="city" data-region="sydhavn" x="204" y="552" font-size="10.5">Havby</text>
+  </g>
+  <g id="labels" text-anchor="middle" fill="#17251c">
+    <text class="region" data-region="nordvik" x="219" y="112" font-size="12" font-weight="600">Nordvik</text>
+    <text class="region" data-region="nordvik" x="219" y="126" font-size="10.5" fill="#3d4a42">0.62 million</text>
+    <text class="region" data-region="fjordland" x="150" y="232" font-size="12" font-weight="600">Fjordland</text>
+    <text class="region" data-region="fjordland" x="150" y="246" font-size="10.5" fill="#3d4a42">0.94 million</text>
+    <text class="region" data-region="ostmark" x="264" y="233" font-size="12" font-weight="600">Ostmark</text>
+    <text class="region" data-region="ostmark" x="264" y="247" font-size="10.5" fill="#3d4a42">1.18 million</text>
+    <text class="region" data-region="mellanland" x="208" y="346" font-size="12" font-weight="600">Mellanland</text>
+    <text class="region" data-region="mellanland" x="208" y="360" font-size="10.5" fill="#3d4a42">1.71 million</text>
+    <text class="region" data-region="vestkyst" x="158" y="436" font-size="12" font-weight="600">Vestkyst</text>
+    <text class="region" data-region="vestkyst" x="158" y="450" font-size="10.5" fill="#3d4a42">1.36 million</text>
+    <text class="region" data-region="sundby" x="272" y="433" font-size="12" font-weight="600">Capital Region</text>
+    <text class="region" data-region="sundby" x="272" y="447" font-size="10.5" fill="#3d4a42">3.05 million</text>
+    <text class="region" data-region="sydhavn" x="221" y="515" font-size="12" font-weight="600">Sydhavn</text>
+    <text class="region" data-region="sydhavn" x="221" y="529" font-size="10.5" fill="#3d4a42">1.14 million</text>
+  </g>
+  <g id="legend" font-size="10.5" fill="#17251c">
+    <text x="16" y="28" font-size="12" font-weight="700">Shelter phase-in</text>
+    <rect x="16" y="38" width="14" height="12" fill="#cfe6d6" stroke="#1b6b3a"/>
+    <text x="36" y="48">Wave 1, from 2028</text>
+    <rect x="16" y="56" width="14" height="12" fill="#e4f0e7" stroke="#1b6b3a"/>
+    <text x="36" y="66">Wave 2, from 2030</text>
+    <rect x="16" y="74" width="14" height="12" fill="#f3f7f4" stroke="#1b6b3a"/>
+    <text x="36" y="84">Wave 3, from 2031</text>
+    <rect x="19" y="96" width="8" height="8" transform="rotate(45 23 100)"/>
+    <text x="36" y="104">Capital</text>
+    <circle cx="23" cy="118" r="3.4"/>
+    <text x="36" y="122">Town</text>
+  </g>
+  <g id="scale" font-size="10.5" fill="#17251c" stroke="#17251c">
+    <path d="M16 566h66" stroke-width="2"/>
+    <path d="M16 561v10M49 561v6M82 561v10" stroke-width="1.2"/>
+    <text x="16" y="586" stroke="none">0</text>
+    <text x="82" y="586" stroke="none" text-anchor="middle">100 km</text>
+  </g>
+  <g id="north" transform="translate(360 40)" fill="#17251c">
+    <path d="M0 -16 L6 6 L0 2 L-6 6 Z"/>
+    <text x="0" y="22" text-anchor="middle" font-size="11" font-weight="700">N</text>
+  </g>
+</svg>

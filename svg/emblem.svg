@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-labelledby="t">
+<title id="t">Arms of the Republic of Lindmark</title>
+<circle cx="50" cy="50" r="47" fill="#1b6b3a"/>
+<circle cx="50" cy="50" r="41.5" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M50 82 C44 74 26 66 22 50 C18 36 26 24 38 22 C44 21 48 24 50 28 C52 24 56 21 62 22 C74 24 82 36 78 50 C74 66 56 74 50 82 Z" fill="#ffffff"/>
+<path d="M50 30 V80" stroke="#1b6b3a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M50 44 L36 36 M50 44 L64 36 M50 56 L32 50 M50 56 L68 50 M50 67 L38 63 M50 67 L62 63" stroke="#1b6b3a" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M50 82 C50 87 47 90 43 92" stroke="#ffffff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+</svg>
