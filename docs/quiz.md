@@ -65,7 +65,7 @@ The rounds were set with the site's editor. Wrong answers follow Gapminder's app
 | Round | Questions | Topic | Level |
 | - | - | - | - |
 | 1 | 1 to 5 | Welfare in general, from real history and trials covered by the site | Easy |
-| 2 | 6 to 10 | The program and its 31 needs | Easy |
+| 2 | 6 to 10 | The program and its needs | Easy |
 | 3 | 11 to 15 | Residents: claims, the card and appeals | Medium |
 | 4 | 16 to 20 | Costs and financing | Medium |
 | 5 | 21 to 25 | The law | Medium to hard |

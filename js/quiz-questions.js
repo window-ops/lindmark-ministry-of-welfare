@@ -54,7 +54,7 @@ window.LM_QUIZ = {
       ],
     },
     {
-      title: "The program and its 31 needs",
+      title: "The program and its needs",
       from: 6,
       to: 10,
       level: "Easy",
