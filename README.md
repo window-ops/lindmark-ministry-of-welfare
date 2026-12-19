@@ -1,5 +1,7 @@
 # Ministry of Welfare, Republic of Lindmark
 
+Note: this is a manual copy of the repository on [GitLab](https://gitlab.com/window-ops-web/lindmark-ministry-of-welfare).
+
 A static website for a fictional Nordic-style government ministry. It presents the Unconditional Universal Basic Needs Program: the law that creates it, its costing, the evidence from other countries, and the strongest objections to it, each with the ministry's response.
 
 The Republic of Lindmark, its institutions, laws, people, votes and figures are invented. The cases on the World pages are real and link to their sources. The outlets, organizations and people on the News pages are invented, including those placed in real countries. The Republic of Fluid, treated on the Critiques pages as a foreign state, comes from an earlier fictional project by the same author. Its constitution, official summary, history and two economy pages are reproduced in `law/` in their original wording and spelling.
